@@ -7,6 +7,7 @@
 
 - [📒Code Convention](Code-Convention)
 - [🆎Commit Convention](Commit-Convention)
+- [🅱️Branch Convention](Branch-Convention)
 
 </div>
 </details>
