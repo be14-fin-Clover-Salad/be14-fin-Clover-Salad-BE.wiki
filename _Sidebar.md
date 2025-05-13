@@ -11,6 +11,18 @@
 
 </div>
 </details>
+
+
+## 📰주요 문서
+<details>
+<summary>문서</summary>
+<div markdown="1">
+
+- [MVP 최종 기능](MVP-최종-기능)
+
+</div>
+</details>
+
   
 
 ## 📅 회의록
@@ -23,6 +35,7 @@
 - [주제 관련 SWOT 분석](주제-관련-SWOT-분석)
 - [주제 자료 분석](주제-자료-분석)
 - [주제 기능 정의서](주제-정의-기능서)
+- [MVP 최종 기능](MVP-최종-기능)
 
 </div>
 </details>
