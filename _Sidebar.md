@@ -1,6 +1,6 @@
 # Clover Wiki
 
-## [📄 Convention]
+## 📄 Convention
 <details>
 <summary>Convention</summary>
 <div markdown="1">
@@ -13,7 +13,7 @@
 </details>
 
 
-## 📰주요 문서
+## 📰 주요 문서
 <details>
 <summary>문서</summary>
 <div markdown="1">
