@@ -11,3 +11,6 @@
 ## 3. 참고자료 정리
 
 ![image](https://github.com/user-attachments/assets/15fbe5b5-a8e9-4f34-9fb3-05d73e6038d4)
+
+
+## 4. 화면 구성
