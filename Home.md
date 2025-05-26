@@ -1,3 +1,11 @@
+# Salad
+
+최적의 영업을 위한 영업 관리 시스템
+
+노후화된 UI/UX  <br>
+기능이 너무 많아 처음에 이해하기 어려움 <br>
+입력해야하는 양이 너무 많음
+
 ## 1. 피드백 정리
 
 ![image](https://github.com/user-attachments/assets/4b2df611-02dd-4de9-8a9d-73eb4170fce4)
