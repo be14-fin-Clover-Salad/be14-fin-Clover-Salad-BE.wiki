@@ -93,3 +93,17 @@
 
 ![image](https://github.com/user-attachments/assets/008f5cae-3bae-4a1a-a981-3cb8fbbdf94c)
 
+## 9. API 명세서
+
+
+## 10. 단위테스트 결과서
+
+## 11. 화면 설계서 및 스토리보드
+
+## 12. 프로그램 사양서
+| 구성 요소   | 인스턴스 타입 / 용량                              | 설명 |
+|-------------|----------------------------------------------------|------|
+| EC2 (FE)    | `t3.micro` (1 vCPU, 1 GiB RAM)                     | 프론트엔드 서버 (Vue 등 정적 리소스 호스팅) |
+| EC2 (BE)    | `t3.medium` (2 vCPU, 4 GiB RAM)                    | 백엔드 서버 (Spring Boot API 서비스) |
+| RDS         | `db.t4g.micro` (MySQL, ARM 기반, 2 vCPU, 1 GiB RAM) | 관계형 데이터베이스 (소규모 트래픽용) |
+| S3          | 5GB (계약서, 계약서 양식, 사원, 상품 관련 파일)     | 정적 파일 저장용 버킷 (총 5개) |
