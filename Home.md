@@ -76,10 +76,9 @@
 
 ## 5. 요구사항 명세서
 
-![image](https://github.com/user-attachments/assets/623237a5-ac7d-49fd-abb6-dc385b3a6cdb)
-![image](https://github.com/user-attachments/assets/a6f7a417-0dc1-4274-9f39-94dcd0d158af)
-![image](https://github.com/user-attachments/assets/6ec51553-b7f8-4a4a-81ab-0fd84e4d81a0)
-![image](https://github.com/user-attachments/assets/a7551b0b-badb-4a8f-aae8-afc6e783a1e4)
+![image](https://github.com/user-attachments/assets/0e998248-de57-46e3-9f69-5cf040603efc)
+![image](https://github.com/user-attachments/assets/65658954-d28b-4c8e-97a8-144b4a111c94)
+![image](https://github.com/user-attachments/assets/42aedea7-5184-436d-91bc-5e900b3fe955)
 
 ## 6. WBS
 
