@@ -83,7 +83,7 @@
 
 ## 6. WBS
 
-![image](https://github.com/user-attachments/assets/3aa57d93-32f2-41bf-9400-313655deb843)
+![image](https://github.com/user-attachments/assets/5a953ea4-7f27-4d20-955c-510f4306c201)
 
 
 ## 7. ERD
