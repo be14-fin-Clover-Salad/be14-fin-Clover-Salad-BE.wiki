@@ -94,6 +94,34 @@
 ![image](https://github.com/user-attachments/assets/008f5cae-3bae-4a1a-a981-3cb8fbbdf94c)
 
 ## 9. API 명세서
+<details>
+<summary>사원 컨트롤러</summary>
+![image](https://github.com/user-attachments/assets/8770a861-a732-4c94-ada8-cc097e6f294f)
+</details>
+<details>
+<summary>계약 컨트롤러</summary>
+![image](https://github.com/user-attachments/assets/4f56c203-d9fe-478e-ac84-bf4c3508c57c)
+</details>
+<details>
+<summary>사원 컨트롤러</summary>
+![image](https://github.com/user-attachments/assets/8770a861-a732-4c94-ada8-cc097e6f294f)
+</details>
+<details>
+<summary>사원 컨트롤러</summary>
+![image](https://github.com/user-attachments/assets/8770a861-a732-4c94-ada8-cc097e6f294f)
+</details>
+<details>
+<summary>사원 컨트롤러</summary>
+![image](https://github.com/user-attachments/assets/8770a861-a732-4c94-ada8-cc097e6f294f)
+</details>
+<details>
+<summary>사원 컨트롤러</summary>
+![image](https://github.com/user-attachments/assets/8770a861-a732-4c94-ada8-cc097e6f294f)
+</details>
+<details>
+<summary>사원 컨트롤러</summary>
+![image](https://github.com/user-attachments/assets/8770a861-a732-4c94-ada8-cc097e6f294f)
+</details>
 
 
 ## 10. 단위테스트 결과서
