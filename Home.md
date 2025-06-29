@@ -96,9 +96,13 @@
 ## 9. API 명세서
 <details>
 <summary>사원 컨트롤러</summary>
+
 ![image](https://github.com/user-attachments/assets/8770a861-a732-4c94-ada8-cc097e6f294f)
+
 ![image](https://github.com/user-attachments/assets/b425ff4f-41f6-4d2d-aea2-924de24e6575)
+
 </details>
+
 <details>
 <summary>부서 컨트롤러</summary>
 ![image](https://github.com/user-attachments/assets/e510c30e-ec14-4007-ab20-b6f8246fc7de)
