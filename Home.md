@@ -89,3 +89,8 @@
 ## 7. ERD
 
 ![image](https://github.com/user-attachments/assets/26334fa6-0ffa-4d1c-a2e8-5b5ed486b81c)
+
+## 8. 시스템 아키텍처
+
+![image](https://github.com/user-attachments/assets/008f5cae-3bae-4a1a-a981-3cb8fbbdf94c)
+
