@@ -88,4 +88,4 @@
 
 ## 7. ERD
 
-![SaladERP (3)](https://github.com/user-attachments/assets/a84b44d9-95ef-4930-b872-e050313b04de)
+![image](https://github.com/user-attachments/assets/26334fa6-0ffa-4d1c-a2e8-5b5ed486b81c)
