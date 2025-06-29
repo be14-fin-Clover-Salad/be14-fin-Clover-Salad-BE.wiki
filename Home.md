@@ -162,6 +162,9 @@
 ![image](https://github.com/user-attachments/assets/c055a4b0-6a54-4c44-b01d-6a3ec86b6832)
 ![image](https://github.com/user-attachments/assets/288f3379-baee-4d47-b856-417a61d80fb3)
 </details>
+<summary>로그 컨트롤러</summary>
+![image](https://github.com/user-attachments/assets/4e711fea-1ba4-4f0f-95cb-4d8faa9936a3)
+</details>
 
 ## 10. 단위테스트 결과서
 
