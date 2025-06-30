@@ -50,7 +50,9 @@
 
 
 </div>
+</details>
 
+<details>
 <summary>기획</summary>
 <div markdown="1">
 
