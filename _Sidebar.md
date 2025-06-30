@@ -1,11 +1,6 @@
 # Clover Wiki
 
-<details>
-<summary>1. [프로젝트 개요](./1.-프로젝트-개요)</summary>
-
-</details>
-
-
+1. [프로젝트 개요](./1.-프로젝트-개요)
 
 
 ## 📄 Convention
