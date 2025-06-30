@@ -1,7 +1,7 @@
 # Clover Wiki
 
 <details>
-<summary># 1. 프로젝트 개요</summary>
+<summary> ## 1. 프로젝트 개요</summary>
 
 1. [프로젝트 개요](./1.-프로젝트-개요)
 
